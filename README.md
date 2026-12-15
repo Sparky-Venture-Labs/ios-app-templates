@@ -47,3 +47,10 @@ struct ContentView: View {
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Work and docs
+
+- **Build and test:** There is no package to build: copy a file into an Xcode project (iOS 16 or later, Xcode 15 or later) and build that project.
+- **Open work:** the [issue list](https://github.com/Sparky-Venture-Labs/ios-app-templates/issues) and the [Dev Tooling board](https://github.com/orgs/Sparky-Venture-Labs/projects/9). Every open issue is on the board.
+- **Docs:** The docs are this README.
+- **Rules for anyone changing this repo:** [ENGINEERING.md](ENGINEERING.md), including how to keep GitHub in sync.
